@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: 2d2a72ddeefb07f192c298b06213809a60dc9669
+_commit: d0367ae
 _src_path: https://github.com/python-project-templates/base.git
 add_extension: site-sveltekit
 brand_name: Barrel Cocktail Co.
