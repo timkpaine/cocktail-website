@@ -23,3 +23,6 @@ vite.config.ts.timestamp-*
 # Tests
 test-results
 playwright-report
+
+# Documentation
+docs/superpowers
