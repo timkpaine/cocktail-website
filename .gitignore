@@ -14,7 +14,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
-<<<<<<< before updating
 !.env.test
 
 # Vite
@@ -24,9 +23,6 @@ vite.config.ts.timestamp-*
 # Tests
 test-results
 playwright-report
-=======
-.DS_Store
 
 # Documentation
 docs/superpowers
->>>>>>> after updating
