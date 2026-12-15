@@ -52,7 +52,7 @@
 	</div>
 
 	<div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.5);">
-		© 2024
+		© 2026
 		<a class="text-white" href="https://barrelcocktail.co/">B.C.C.</a>
 	</div>
 </footer>

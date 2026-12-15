@@ -24,7 +24,9 @@ pnpm test
 pnpm build
 ```
 
-Build output is written to `build/`, including the custom domain from `static/CNAME`.
+Build output is written to `build/`. Successful pushes to `main` publish it to GitHub Pages.
+To redeploy, run **Build Status** from the Actions tab with `main` selected. The custom domain
+is configured in the repository's Pages settings.
 
 ## Update template tooling
 
