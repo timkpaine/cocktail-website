@@ -1,6 +1,6 @@
 <div class="relative w-full h-full pb-8 bg-black">
-	<main class="mx-auto max-w-7xl px-4 py-10">
-		<div class="grid grid-cols-3 gap-6">
+	<main class="mx-auto max-w-7xl px-4 py-6 sm:py-10">
+		<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
 			<div class="flex flex-col items-center bg-zinc-700 text-white rounded-lg border shadow-md">
 				<div class="flex flex-col w-full justify-between p-4 leading-normal">
 					<h1 class="text-xl font-bold">Homer&apos;s Old Fashioned</h1>
